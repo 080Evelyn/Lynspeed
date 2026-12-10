@@ -683,7 +683,7 @@ const QuickAccess: React.FC = () => {
       </section>
 
       {/* STICKY MOBILE CTA BAR */}
-      <div className="fixed bottom-0 inset-x-0 bg-white border-t border-gray-200 !px-3 sm:!px-4 !py-2.5 sm:!py-3 flex items-center justify-between gap-2 sm:gap-3 md:hidden z-40 shadow-lg">
+      <div className="fixed bottom-0 inset-x-0 bg-white border-t border-gray-200 !pl-3 sm:!pl-4 !pr-20 sm:!pr-24 !py-2.5 sm:!py-3 flex items-center justify-between gap-2 sm:gap-3 md:hidden z-40 shadow-lg">
         <div className="min-w-0">
           <p className="text-[11px] text-gray-500 truncate">
             Have an account?{" "}
@@ -695,23 +695,18 @@ const QuickAccess: React.FC = () => {
               Log in
             </button>
           </p>
-          <p className="text-xs sm:text-sm font-extrabold text-gray-900 truncate">From ₦650/wk • Free Trial</p>
+          <p className="text-xs sm:text-sm font-extrabold text-gray-900 truncate">
+            From ₦650/wk • Free Trial
+          </p>
         </div>
-        <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={goToRegister}
-            className="bg-emerald-600 text-white !px-3 !py-2.5 rounded-xl font-bold text-xs shadow"
-          >
-            Free Trial
-          </button>
-          <button
-            onClick={scrollToPricing}
-            className="bg-[#0659a6] text-white !px-3.5 sm:!px-4 !py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow"
-          >
-            Plans →
-          </button>
-        </div>
+
+        <button
+          type="button"
+          onClick={goToRegister}
+          className="bg-emerald-600 hover:bg-emerald-700 text-white !px-3.5 !py-2.5 rounded-xl font-bold text-xs shadow shrink-0"
+        >
+          Free Trial
+        </button>
       </div>
 
       <Footer />
